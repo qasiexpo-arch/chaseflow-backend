@@ -296,7 +296,7 @@ app.get('/config.js', (_req, res) => {
   res.type('application/javascript').set('Cache-Control', 'no-store').send(`window.CHASEFLOW = ${JSON.stringify(cfg)};`);
 });
 
-app.use(express.static(path.join(__dirname, 'public')));
+app.use(express.static(path.join(__dirname, 'public'), { extensions: ['html'] }));
 
 // ---------- signed-in user routes ----------
 app.get('/api/me', requireAuth, wrap(async (req, res) => {

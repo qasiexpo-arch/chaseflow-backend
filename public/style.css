@@ -104,3 +104,11 @@ td.actions { white-space: nowrap; display: flex; gap: .35rem; }
   h1 { font-size: 1.9rem; }
   .step .row { grid-template-columns: 1fr; }
 }
+
+/* legal pages */
+a { color: var(--brand); }
+.doc { max-width: 760px; margin: 0 auto; padding: 2rem 1.25rem 4rem; display: block; }
+.doc h1 { font-size: 2rem; }
+.doc h2 { margin-top: 1.75rem; }
+.doc ul { padding-left: 1.2rem; }
+.doc li { margin-bottom: .4rem; }

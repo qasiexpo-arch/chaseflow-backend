@@ -159,7 +159,8 @@ function viewAuth(mode = 'signin', note = null) {
           { class: 'pricing' },
           h('div', { class: 'plan' }, h('strong', {}, 'Free'), h('span', {}, `Up to ${C.freeLimit} open invoices`)),
           h('div', { class: 'plan pro' }, h('strong', {}, `Pro \u00b7 ${C.proPrice}`), h('span', {}, 'Unlimited invoices'))
-        )
+        ),
+        h('p', { class: 'muted', style: 'margin-top:1.5rem' }, h('a', { href: '/privacy' }, 'Privacy Policy'), ' \u00b7 ', h('a', { href: '/terms' }, 'Terms of Service'))
       ),
       h(
         'section',
